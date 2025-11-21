@@ -1,0 +1,7 @@
+C:\LT_WIN\bttl\bttl\bin\Debug\bttl.exe.config
+C:\LT_WIN\bttl\bttl\bin\Debug\bttl.exe
+C:\LT_WIN\bttl\bttl\bin\Debug\bttl.pdb
+C:\LT_WIN\bttl\bttl\obj\Debug\bttl.csproj.AssemblyReference.cache
+C:\LT_WIN\bttl\bttl\obj\Debug\bttl.csproj.CoreCompileInputs.cache
+C:\LT_WIN\bttl\bttl\obj\Debug\bttl.exe
+C:\LT_WIN\bttl\bttl\obj\Debug\bttl.pdb
